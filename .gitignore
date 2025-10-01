@@ -1,0 +1,91 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+
+# --------------------
+# Environment / Virtualenv
+# --------------------
+.env
+.env.*        # กันไฟล์ env หลายเวอร์ชัน เช่น .env06, .env55
+*.env
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+
+# --------------------
+# IDE / Editor
+# --------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --------------------
+# Django / Database
+# --------------------
+db.sqlite3
+db.sqlite3-journal
+
+# --------------------
+# Logs / Cache / Temp
+# --------------------
+*.log
+*.pot
+*.pyc
+*.pkl
+*.tmp
+*.cache/
+.cache/
+*.pid
+*.seed
+*.out
+
+# --------------------
+# Node / Frontend
+# --------------------
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+.pnp/
+.pnp.js
+
+# --------------------
+# Build / Dist
+# --------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+*.manifest
+*.spec
+
+# --------------------
+# OS Files
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Project-specific
+# --------------------
+data/                # โฟลเดอร์ data ที่ไม่อยาก push ขึ้น
+*.csv                # กันไฟล์ dataset ขนาดใหญ่ (ถ้ามี)
+*.xlsx
+*.bak
+
+# --------------------
+# Docker
+# --------------------
+docker-compose.override.yml
+*.pid
